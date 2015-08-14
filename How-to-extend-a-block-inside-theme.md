@@ -1,0 +1,42 @@
+You can extend the `view.php` and `style.php` file of any block inside a theme. To do this you need to create a folder named after the blocks slug that you want to edit, inside a theme.
+
+###Example:
+Lets extend the Blog 1 block. Find the Onepager default blocks folder. Open the wponepager/blocks/Blogs/blog-1/config.php file and find the slug.
+
+```php
+<?php return array(
+  'slug' => 'blog-1',
+
+  .......
+```
+
+Create `blog-1` folder inside themes blocks folder `your-theme/onepager/blocks/blog-1`
+
+Copy the `view.php` and `style.php` file inside `blog-1` folder. Now you can edit them up to your needs. `view.php` and `style.php`  files have access to these variables.
+
+###$id
+different for every section that implements a block
+
+**example:**
+```php
+<section id="<?php echo $id?>">
+  ....
+</section>
+```
+###$url
+url of the block folder
+
+**example:**
+```php
+<section id="<?php echo $id?>">
+  <img src="<?php echo $url?>/assets/block-image.png"/>
+</section>
+```
+
+###$content, $settings, $styles
+**example:**
+```php
+<section id="<?php echo $id?>">
+  <img src="<?php echo $content['logo']?>"/>
+</section>
+```
