@@ -1,9 +1,9 @@
 Lets create a dummy block for onepager.
 
-##Step 1: create folder:
+###Step 1: create folder:
 Create `your-theme/onepager/blocks/Dummy` folder.
 
-##Step 2: create config file:
+###Step 2: create config file:
 Create a config.php file inside the `Dummy` folder. Config file holds all the configurations needed for this block.
 
 ```php
@@ -15,7 +15,7 @@ return array(
 );
 ```
 
-##Step 3: create a view file
+###Step 3: create a view file
 Create a `view.php` file inside the `Dummy` folder. Write `Hello world` in your `view.php` file.
 
 ##Things to remember
