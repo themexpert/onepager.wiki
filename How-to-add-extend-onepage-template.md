@@ -1,4 +1,3 @@
-#How to add/extend onepage template
 Onepager uses a custom page template for rendering Onepager pages. You can add/extend onepager templates to open new possiblities. Like addding a default sidebar, header, footer.
 
 ##Option 1:
