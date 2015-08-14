@@ -1,4 +1,4 @@
-Lets create a dummy block for onepager.
+Lets create a dummy block for onepager. (writing in progress..)
 
 ###Step 1: create folder:
 Create `your-theme/onepager/blocks/Dummy` folder.
