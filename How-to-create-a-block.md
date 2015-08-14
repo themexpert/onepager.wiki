@@ -10,7 +10,8 @@ Create a config.php file inside the `Dummy`. Config file holds all the configura
 <?php
 
 return array(
-    'slug' => 'dummy'
+    'slug' => 'dummy' //must be unique, add prefix if necessary
+    'name' => 'Dummy' //Could be anything
 );
 ```
 
