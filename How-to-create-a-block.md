@@ -1,9 +1,9 @@
 Lets create a dummy block for onepager.
 
-##Folder:
+##Step 1: create folder:
 Create `onepager/blocks/Dummy` folder inside your theme.
 
-##Config file:
+##Step 2: create config file:
 Create a config.php file inside the `Dummy`. Config file holds all the configurations needed for this block.
 
 ```php
