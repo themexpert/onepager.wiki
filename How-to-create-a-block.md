@@ -4,7 +4,7 @@ Lets create a dummy block for onepager.
 Create `your-theme/onepager/blocks/Dummy` folder.
 
 ##Step 2: create config file:
-Create a config.php file inside the `Dummy`. Config file holds all the configurations needed for this block.
+Create a config.php file inside the `Dummy` folder. Config file holds all the configurations needed for this block.
 
 ```php
 <?php
@@ -14,6 +14,9 @@ return array(
     'name' => 'Dummy' //Could be anything
 );
 ```
+
+##Step 3: create a view file
+Create a `view.php` file inside the `Dummy` folder. Write `Hello world` in your `view.php` file.
 
 ##Things to remember
 1. Always add unique prefix before your block slug name. If your name is Arifur Rahman your prefix could be arbd or ar7 or even ar. So if you are creating a block named Dummy its prefix should be arbd-dummy.
