@@ -3,8 +3,9 @@ Welcome to the onepager wiki! (on progress...)
 Onepager was designed from day one to create a great develop experience. We are currently working on documenting all the great features of Onepager.
 
 ##Articles
-- [Field Types](https://github.com/themexpert/onepager/wiki/Field-Types)
-- [How to add onepage template](https://github.com/themexpert/onepager/wiki/How-to-add-extend-onepage-template)
-- [How to create a block](https://github.com/themexpert/onepager/wiki/How-to-create-a-block)
-- [How to extend a block inside theme](https://github.com/themexpert/onepager/wiki/How-to-extend-a-block-inside-theme)
 - [Introduction to block](https://github.com/themexpert/onepager/wiki/Introduction-to-blocks)
+- [How to extend a block inside theme](https://github.com/themexpert/onepager/wiki/How-to-extend-a-block-inside-theme)- [Field Types](https://github.com/themexpert/onepager/wiki/Field-Types)
+- [How to create a block](https://github.com/themexpert/onepager/wiki/How-to-create-a-block)
+- [How to add onepage template](https://github.com/themexpert/onepager/wiki/How-to-add-extend-onepage-template)
+
+
