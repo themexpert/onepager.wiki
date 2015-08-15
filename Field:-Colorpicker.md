@@ -6,7 +6,7 @@ Colorpicker in Onepager is a new way to take control over the color on onepager-
 
 Name  | Type   | Default  | Description
 ----- | ------ | -------- | ----------------------------------------------------------
-type  | string | repeater | This Value identifies the field type
+type  | string | colorpicker | This Value identifies the field type
 name  | string |          | A unique name required to define
 label | string |          | Displays as field label
 value | string |          | The value should be HEX/RGB/RGBE value
