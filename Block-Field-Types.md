@@ -1,9 +1,3 @@
----
-title: Field Type
-taxonomy:
-  category: docs
----
-
 Fields are great way to enable option handles in an application. Like others, **Onepager** accepts vast array essential field, that you need to make a website loveable. Here are those, have  your eyes on them.
 
 # Text
