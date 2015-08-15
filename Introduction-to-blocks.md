@@ -1,5 +1,4 @@
 <div id="body-inner">
-<h1>Introduction to Blocks</h1>
 <p>
 	</p><p>Want to be away from the treadmill of writing same code again and again? Try <strong>OnePager</strong>. We have crafted OnePager with pre-designed block based architecture, that give you power to create unlimited amount of design block without wiring a single line of code, even the prior experience of design fuss. We’ve created unlimited block ready for you with innumerable variation, that allow to make a webstie without touching your keyboard.  </p>
 <p>OnePager comes with innumerous variation of Blocks, including Header, Footer, Team, Pricing Table. Now walk-through the quick breakdown of what they are, how they look, and how they are enabled for your OnePager-powered theme.</p>
