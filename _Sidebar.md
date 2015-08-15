@@ -1,0 +1,8 @@
+[media](#media)
+[icon](#icon)
+[image](#image)
+[colorpicker](#colorpicker)
+[text](#text)
+[textarea](#textarea)
+[editor](#editor)
+[link](#link)
