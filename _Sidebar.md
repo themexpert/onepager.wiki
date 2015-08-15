@@ -1,4 +1,4 @@
-Field Types:
+##Field Types:
 
 - [media](#media)
 - [icon](#icon)
