@@ -1,5 +1,4 @@
 <div id="body-inner">
-<h1>Menu Linking</h1>
 <p>
 	</p><p>One page websites are incorporated with many of individual blocks. Each block servers a unique purpose. To navigate the users instantly in the prioritise one, menu items are directly linked to directly those blocks. In OnePager, It’s simple. Let’s dig in.</p>
 <h3>Step 01</h3>
