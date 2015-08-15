@@ -18,6 +18,6 @@ array(
       'name'  => 'title', // Required
       'type'  => 'text', // This can be of any type but repeater
       'label' => 'Title', // Optional, name will use instead
-      'value' => array() // This makes a control single repeatable
+      'value' => array("") // This makes a control single repeatable
 ),
 ```
