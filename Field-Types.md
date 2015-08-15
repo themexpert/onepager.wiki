@@ -1,5 +1,4 @@
 <div id="body-inner">
-<h1>Field Type</h1>
 <p>
 	</p><p>Fields are great way to enable option handles in an application. Like others, <strong>Onepager</strong> accepts vast array essential field, that you need to make a website loveable. Here are those, have  your eyes on them.</p>
 <h3>Text</h3>
