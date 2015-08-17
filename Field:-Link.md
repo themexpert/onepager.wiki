@@ -7,7 +7,6 @@ Name        | Type   | Default | Description
 type        | string | text    | This Value identifies the field type
 name        | string |         | A unique name required to define
 label       | string |         | Displays as field label
-placeholder | string |         | Text to display in the input when no value is present
 text        | string |         | Link text inside a tag 
 target      | boolean|  false  | true: opens links in new window, false: current window
 url         | string |         | should be a url with http://
