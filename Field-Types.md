@@ -31,3 +31,6 @@ OnePager basically makes you one page website in WordPress. When you are dealing
 - [Category](https://github.com/themexpert/onepager/wiki/Field:-Category)
 - [Menu](https://github.com/themexpert/onepager/wiki/Field:-Menu)
 - [Page](https://github.com/themexpert/onepager/wiki/Field:-page)
+
+## Conditional Fields
+- [Switch Conditional](https://github.com/themexpert/onepager/wiki/Field:-Switch-Conditional)
