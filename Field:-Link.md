@@ -1,7 +1,5 @@
 A Link field with text, url and target.
 
-![alt text](http://docs.getonepager.com/user/pages/02.blocks/02.field/text.png "Logo Title Text 1")<p style="text-align:center">Preview</p>
-
 ### Arguments
 
 Name        | Type   | Default | Description
