@@ -18,7 +18,6 @@ array(
       'name' => 'title', // Required
       'type' => 'link',
       'label' => 'Title', // Optional, name will use instead
-      'placeholder' => 'Your title here', // Optional, name will use instead
       'url'=> '', // optional
       'target'=> false, // optional 
       'text'=> '' // optional
