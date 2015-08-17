@@ -4,7 +4,7 @@ A Link field with text, url and target.
 
 Name        | Type   | Default | Description
 ----------- | ------ | ------- | -----------------------------------------------------
-type        | string | text    | This Value identifies the field type
+type        | string | link    | This Value identifies the field type
 name        | string |         | A unique name required to define
 label       | string |         | Displays as field label
 text        | string |         | Link text inside a tag 
