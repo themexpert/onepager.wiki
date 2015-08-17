@@ -4,6 +4,7 @@
 - [Select](https://github.com/themexpert/onepager/wiki/Field:-Select)
 - [Editor](https://github.com/themexpert/onepager/wiki/Field:-Editor)
 - [Switch](https://github.com/themexpert/onepager/wiki/Field:-Switch)
+- [Link](https://github.com/themexpert/onepager/wiki/Field:-Link)
 
 ##Repeatable Fields
 
