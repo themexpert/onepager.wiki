@@ -1,6 +1,6 @@
 Lets create a block named my-content
 
-.
+`.
 ├── themename
 |   ├── onepager
 |   |   ├── blocks
@@ -12,6 +12,7 @@ Lets create a block named my-content
 |   |   |   |   ├── assets
 |   |   |   |   |   ├── style.css
 |   |   |   |   |   ├── script.js
+`
 
 
 
