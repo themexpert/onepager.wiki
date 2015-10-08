@@ -17,8 +17,8 @@ Onepager was designed from day one to create a great develop experience. We are 
 - [How to add css/js in a block](https://github.com/themexpert/onepager/wiki/How-to-add-js-css-to-a-block)
 
 ###Javascript Plugins
-- [How to use bootstrap javascript components in a block (coming soon)](https://github.com/themexpert/onepager/wiki/How-to-use-bootstrap-javascript-components-in-a-block)
-- [How to use jquery plugins in a block (coming soon)](https://github.com/themexpert/onepager/wiki/How-to-use-jquery-plugins-in-a-block)
+- [How to use bootstrap javascript components in a block](https://github.com/themexpert/onepager/wiki/How-to-use-bootstrap-javascript-components-in-a-block) (coming soon)
+- [How to use jquery plugins in a block](https://github.com/themexpert/onepager/wiki/How-to-use-jquery-plugins-in-a-block) (coming soon)
 
 ###Extend/Override
 - [How to extend a block inside theme](https://github.com/themexpert/onepager/wiki/How-to-extend-a-block-inside-theme)
