@@ -1,4 +1,19 @@
-In block config.php
+Lets create a block named my-content
+
+.
+├── themename
+|   ├── onepager
+|   |   ├── blocks
+|   |   |   ├── custom-block
+|   |   |   |   ├── config.php
+|   |   |   |   ├── style.php
+|   |   |   |   ├── view.php
+|   |   |   |   ├── block.css
+|   |   |   |   ├── assets
+|   |   |   |   |   ├── style.css
+|   |   |   |   |   ├── script.js
+
+
 
 ```php
 return array(
@@ -6,6 +21,5 @@ return array(
 'assets' => function( $url ){
    Onepager::addStyle('blog-1', $url . '/style.css');
 }
-...
-)
+);
 ```
