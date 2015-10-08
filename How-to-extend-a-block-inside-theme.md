@@ -37,7 +37,7 @@ Create `blog-1` folder inside themes blocks folder `your-theme/onepager/override
 	|   |   |   |   ├── style.php
 	|   |   |   |   ├── block.css
 
-Copy the `view.php` ,`style.php` and `block.css` file inside `blog-1` folder. Now you can edit them up to your needs. `view.php` and `style.php`  files have access to these variables.
+Copy the `view.php` ,`style.php` and `block.css` file inside `blog-1` folder. Now you can edit them up to your needs. `view.php` and `style.php`  files have access to these variables. You can keep all 3 of the files or one of them.
 
 ###$id
 
