@@ -5,7 +5,10 @@ Onepager was designed from day one to create a great develop experience. We are 
 ##Articles
 - [Introduction to block](https://github.com/themexpert/onepager/wiki/Introduction-to-blocks)
 - [Field Types Reference](https://github.com/themexpert/onepager/wiki/Field-Types)
+
+###Templates
 - [How to add onepage template](https://github.com/themexpert/onepager/wiki/How-to-add-extend-onepage-template)
+- [How to override default onepager template](https://github.com/themexpert/onepager/wiki/How-to-override-default-onepager-template)
 
 ###Blocks
 - [How to disable some blocks](https://github.com/themexpert/onepager/wiki/How-to-disable-Blocks)
@@ -15,4 +18,3 @@ Onepager was designed from day one to create a great develop experience. We are 
 ###Extend/Override
 - [How to extend a block inside theme](https://github.com/themexpert/onepager/wiki/How-to-extend-a-block-inside-theme)
 - [How to override block style inside theme](https://github.com/themexpert/onepager/wiki/How-to-override-block-style-inside-theme)
-- [How to override default onepager template](https://github.com/themexpert/onepager/wiki/How-to-override-default-onepager-template)
