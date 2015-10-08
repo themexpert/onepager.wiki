@@ -36,7 +36,17 @@ We will enqueue css files by using special onepager asset function `Onepager::ad
 return array(
 ...
 'assets' => function( $blockRootUrl ){
-   Onepager::addStyle('my-custom-block-style', $blockRootUrl.'/assets/style.css);
+   Onepager::addStyle('my-custom-block-style', $blockRootUrl.'/assets/style.css');
+}
+);
+```
+
+We can define style dependencies by using a 3rd parameter.
+```php
+return array(
+...
+'assets' => function( $blockRootUrl ){
+   Onepager::addStyle('my-custom-block-style', $blockRootUrl.'/assets/style.css', array('tx-bootstrap'));
 }
 );
 ```
@@ -47,7 +57,19 @@ We will enqueue js files by using another special onepager asset function `Onepa
 return array(
 ...
 'assets' => function( $blockRootUrl ){
-   Onepager::addScript('my-custom-block-script', $blockRootUrl.'/assets/script.js);
+   Onepager::addScript('my-custom-block-script', $blockRootUrl.'/assets/script.js');
+}
+);
+```
+
+
+We can define script dependencies by using a 3rd parameter.
+
+```php
+return array(
+...
+'assets' => function( $blockRootUrl ){
+   Onepager::addScript('my-custom-block-script', $blockRootUrl.'/assets/script.js', array('jquery', 'tx-bootstrap'));
 }
 );
 ```
