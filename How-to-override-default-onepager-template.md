@@ -49,3 +49,6 @@ The most important parts of this file are these function calls
 - wp_footer()
 
 As long as you do not remove them you are free to do whatever you wish.
+
+##Related:
+- [How to add a new onepager template](https://github.com/themexpert/onepager/wiki/How-to-add-a-new-onepage-template)
