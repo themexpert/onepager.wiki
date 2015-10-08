@@ -1,4 +1,4 @@
-Onepager uses a custom page template for rendering Onepager pages. Thus opening new possiblities of addding a default sidebar, header, footer.
+Onepager uses a custom page template for rendering Onepager pages. You can add new custom onepager templates thus opening possibilities of adding a default sidebar, header, footer.
 
 	.
 	├── wp-content/themes/themename
