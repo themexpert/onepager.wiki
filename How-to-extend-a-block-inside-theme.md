@@ -25,7 +25,7 @@ return array(
   ...
 ```
 
-Create `blog-1` folder inside themes blocks folder `your-theme/onepager/blocks/blog-1`
+Create `blog-1` folder inside themes blocks folder `your-theme/onepager/overrides/blog-1`
 
 	
 	.
