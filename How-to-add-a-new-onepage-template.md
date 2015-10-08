@@ -33,3 +33,5 @@ Create any custom page template file that starts with `onepager-` will be consid
 </body>
 </html>
 ```
+
+[How to use a custom onepager template](https://github.com/themexpert/onepager/wiki/How-to-use-a-custom-onepager-template) 
