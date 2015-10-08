@@ -9,6 +9,7 @@ Onepager was designed from day one to create a great develop experience. We are 
 ###Templates
 - [How to add onepage template](https://github.com/themexpert/onepager/wiki/How-to-add-extend-onepage-template)
 - [How to override default onepager template](https://github.com/themexpert/onepager/wiki/How-to-override-default-onepager-template)
+- [How to use a custom onepager template](https://github.com/themexpert/onepager/wiki/How-to-use-a-custom-onepager-template)
 
 ###Blocks
 - [How to disable some blocks](https://github.com/themexpert/onepager/wiki/How-to-disable-Blocks)
