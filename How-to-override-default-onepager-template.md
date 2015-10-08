@@ -10,6 +10,7 @@ Copy this file inside your theme
 	├── wp-content/themes/themename
 	|   ├── onepager
 	|   |   |   ├── onepage.php
+	
 
 The most important parts of this file are these function calls 
 -the_content()
