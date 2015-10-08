@@ -11,6 +11,6 @@ Onepager was designed from day one to create a great develop experience. We are 
 - - - [How to add onepage template](https://github.com/themexpert/onepager/wiki/How-to-add-extend-onepage-template)
 
 ###Extend/Override
-- - - [How to extend a block inside theme](https://github.com/themexpert/onepager/wiki/How-to-extend-a-block-inside-theme)
-- - - [How to override block style inside theme](https://github.com/themexpert/onepager/wiki/How-to-override-block-style-inside-theme)
-- - - [How to override default onepager template](https://github.com/themexpert/onepager/wiki/How-to-override-default-onepager-template)
+- [How to extend a block inside theme](https://github.com/themexpert/onepager/wiki/How-to-extend-a-block-inside-theme)
+- [How to override block style inside theme](https://github.com/themexpert/onepager/wiki/How-to-override-block-style-inside-theme)
+- [How to override default onepager template](https://github.com/themexpert/onepager/wiki/How-to-override-default-onepager-template)
