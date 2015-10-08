@@ -15,7 +15,7 @@ To do this you need to create a folder named after the blocks slug that you want
 	|   |   |   |   ├── block.css
 	|   |   |   |   ├── block.jpg
     
-Lets extend the Blog 1 block. Find the Onepager default blocks folder. Open the `config.php` file and find the slug.
+Lets extend the `blog-1` block. Find the Onepager default blocks folder. Open the `config.php` file and find the slug.
 
 
 ```php
