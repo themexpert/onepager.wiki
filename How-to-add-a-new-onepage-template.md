@@ -8,7 +8,7 @@ Create any custom page template file that starts with `onepager-` will be consid
 
 ```php
 //onepager-with-sidebar.php
-<?php /* Template Name: OnePager */ ?>
+<?php /* Template Name: OnePager With Sidebar */ ?>
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
