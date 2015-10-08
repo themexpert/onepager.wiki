@@ -25,6 +25,8 @@
 
 ```
 ###Override
+Onepager uses a custom page template for rendering Onepager pages. You can override this template to open new possibilities by adding a default sidebar, header, footer.
+
 Onepager template file location
 
 	.
