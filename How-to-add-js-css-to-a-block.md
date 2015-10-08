@@ -6,8 +6,8 @@ Lets create a block named my-content
 	|   |   ├── blocks
 	|   |   |   ├── custom-block
 	|   |   |   |   ├── config.php
-	|   |   |   |   ├── style.php
 	|   |   |   |   ├── view.php
+	|   |   |   |   ├── style.php
 	|   |   |   |   ├── block.css
 	|   |   |   |   ├── assets
 	|   |   |   |   |   ├── style.css
