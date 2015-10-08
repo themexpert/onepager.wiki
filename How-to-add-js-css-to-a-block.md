@@ -32,6 +32,8 @@ The `$blockRootUrl` variable is the url of the block root directory. Now we have
 
 ###Add Style
 We will enqueue css files by using special onepager asset function `Onepager::addStyle($uniqueAssetName, $assetUrl)`.
+NOTE: `$uniqueAssetName` must be unique to other asset names.
+
 ```php
 return array(
 	...
@@ -60,6 +62,8 @@ return array(
 
 ###Add Script
 We will enqueue js files by using another special onepager asset function `Onepager::addStyle($uniqueAssetName, $assetUrl)`.
+NOTE: `$uniqueAssetName` must be unique to other asset names. 
+
 ```php
 return array(
 ...
@@ -87,3 +91,5 @@ return array(
 	}
 );
 ```
+
+##NOTE
