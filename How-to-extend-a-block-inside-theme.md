@@ -1,7 +1,20 @@
-You can extend the `view.php` and `style.php` file of any block inside a theme. To do this you need to create a folder named after the blocks slug that you want to edit, inside a theme.
+You can extend the `view.php`, `style.php` and `block.css` file of any block inside a theme. 
+To do this you need to create a folder named after the blocks slug that you want to edit, inside a theme.
 
 ###Example:
 Lets extend the Blog 1 block. Find the Onepager default blocks folder. Open the `tx-onepager/blocks/Blogs/blog-1/config.php` file and find the slug.
+	
+	.
+	├── wp-content/plugins/tx-onepagger
+	|   ├── blocks
+	|   |   ├── blogs
+	|   |   |   ├── blog-1
+	|   |   |   |   ├── config.php
+	|   |   |   |   ├── view.php
+	|   |   |   |   ├── style.php
+	|   |   |   |   ├── block.css
+	|   |   |   |   ├── block.jpg
+
 
 ```php
 <?php return array(
