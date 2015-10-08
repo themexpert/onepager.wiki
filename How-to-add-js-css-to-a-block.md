@@ -1,18 +1,18 @@
 Lets create a block named my-content
 
-`.
-├── themename
-|   ├── onepager
-|   |   ├── blocks
-|   |   |   ├── custom-block
-|   |   |   |   ├── config.php
-|   |   |   |   ├── style.php
-|   |   |   |   ├── view.php
-|   |   |   |   ├── block.css
-|   |   |   |   ├── assets
-|   |   |   |   |   ├── style.css
-|   |   |   |   |   ├── script.js
-`
+	.
+	├── themename
+	|   ├── onepager
+	|   |   ├── blocks
+	|   |   |   ├── custom-block
+	|   |   |   |   ├── config.php
+	|   |   |   |   ├── style.php
+	|   |   |   |   ├── view.php
+	|   |   |   |   ├── block.css
+	|   |   |   |   ├── assets
+	|   |   |   |   |   ├── style.css
+	|   |   |   |   |   ├── script.js
+
 
 
 
