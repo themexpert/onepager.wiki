@@ -35,5 +35,5 @@ Create any custom page template file that starts with `onepager-` will be consid
 ```
 
 Related:
-[How to use a custom onepager template](https://github.com/themexpert/onepager/wiki/How-to-use-a-custom-onepager-template) 
-[How to override default onepager template](https://github.com/themexpert/onepager/wiki/How-to-override-default-onepager-template)
+- [How to use a custom onepager template](https://github.com/themexpert/onepager/wiki/How-to-use-a-custom-onepager-template) 
+- [How to override default onepager template](https://github.com/themexpert/onepager/wiki/How-to-override-default-onepager-template)
