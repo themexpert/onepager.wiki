@@ -24,8 +24,11 @@ Create any custom page template file that starts with `onepager-` will be consid
 <body <?php body_class(); ?> >
 
 	<div class="op-sections">
-			<?php the_content(); ?>
+	   <?php the_content(); ?>
 	</div>
+        <div class="sidebar">
+           <?php dynamic_sidebar() ?>
+        </div>
 
 	<?php wp_footer(); ?>
 </body>
