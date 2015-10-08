@@ -6,6 +6,7 @@ Onepager template file location
 	|   |   |   ├── onepage.php
 	
 Copy this file inside your theme
+
 	.
 	├── wp-content/themes/themename
 	|   ├── onepager
