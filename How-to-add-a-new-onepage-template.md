@@ -22,13 +22,12 @@ Create any custom page template file that starts with `onepager-` will be consid
 </head>
 
 <body <?php body_class(); ?> >
-
+        <?php get_header() ?>
 	<div class="op-sections">
 	   <?php the_content(); ?>
 	</div>
-        <div class="sidebar">
-           <?php dynamic_sidebar() ?>
-        </div>
+        <?php get_sidebar() ?>
+        <?php get_footer() ?>        
 
 	<?php wp_footer(); ?>
 </body>
