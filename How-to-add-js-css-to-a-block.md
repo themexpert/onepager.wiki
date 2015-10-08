@@ -13,19 +13,29 @@ Lets create a block named my-content
 	|   |   |   |   |   ├── style.css
 	|   |   |   |   |   ├── script.js
 
+##block.css
+In this block the `block.css` file will be loaded automatically when the block is used inside a page. 
 
-In this block the `block.css` file will be loaded automatically when the block is used inside a page. But the assets/style.css and assets/script.js will not be loaded automatically so they will need to be loaded manually in config.php file.
-
-
-So we will create a new `assets` key inside config file and define an anonymous function. T
-
+##Other assets
+The `assets/style.css` and `assets/script.js` will not be loaded automatically so they will need to be loaded manually in the `config.php` file. So we will create a new `assets` key inside config file and define an anonymous function.
 
 ```php
 return array(
 ...
-'assets' => function( $url ){
+'assets' => function( $blockRootUrl ){
 
 }
 );
 ```
 
+The `$blockRootUrl` variable is the url of the block root directory. Now we have the urls of the two assets file. `$blockRootUrl.'/assets/style.css'` and `$blockRootUrl.'/assets/script.js'`. We will enqueue them by using special onepager asset function `Onepager::addStyle($uniqueAssetName, $assetUrl)`.
+
+###Add Style
+```php
+return array(
+...
+'assets' => function( $blockRootUrl ){
+   Onepager::addStyle($uniqueAssetName, $assetUrl)
+}
+);
+```
