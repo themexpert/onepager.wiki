@@ -1,7 +1,7 @@
 Lets create a block named my-content
 
 	.
-	├── themename
+	├── wp-content/themes/themename
 	|   ├── onepager
 	|   |   ├── blocks
 	|   |   |   ├── custom-block
