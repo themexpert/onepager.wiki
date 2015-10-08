@@ -28,14 +28,26 @@ return array(
 );
 ```
 
-The `$blockRootUrl` variable is the url of the block root directory. Now we have the urls of the two assets file. `$blockRootUrl.'/assets/style.css'` and `$blockRootUrl.'/assets/script.js'`. We will enqueue them by using special onepager asset function `Onepager::addStyle($uniqueAssetName, $assetUrl)`.
+The `$blockRootUrl` variable is the url of the block root directory. Now we have the urls of the two assets file. `$blockRootUrl.'/assets/style.css'` and `$blockRootUrl.'/assets/script.js'`.
 
 ###Add Style
+We will enqueue css files by using special onepager asset function `Onepager::addStyle($uniqueAssetName, $assetUrl)`.
 ```php
 return array(
 ...
 'assets' => function( $blockRootUrl ){
-   Onepager::addStyle($uniqueAssetName, $assetUrl)
+   Onepager::addStyle('my-custom-block-style', $blockRootUrl.'/assets/style.css);
+}
+);
+```
+
+###Add Script
+We will enqueue js files by using another special onepager asset function `Onepager::addStyle($uniqueAssetName, $assetUrl)`.
+```php
+return array(
+...
+'assets' => function( $blockRootUrl ){
+   Onepager::addScript('my-custom-block-script', $blockRootUrl.'/assets/script.js);
 }
 );
 ```
