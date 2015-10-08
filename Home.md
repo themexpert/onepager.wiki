@@ -7,7 +7,7 @@ Onepager was designed from day one to create a great develop experience. We are 
 - [Field Types Reference](https://github.com/themexpert/onepager/wiki/Field-Types)
 
 ###Templates
-- [How to add a custom onepager template](https://github.com/themexpert/onepager/wiki/How-to-add-extend-onepage-template)
+- [How to add a new onepager template](https://github.com/themexpert/onepager/wiki/How-to-add-a-new-onepage-template)
 - [How to override default onepager template](https://github.com/themexpert/onepager/wiki/How-to-override-default-onepager-template)
 - [How to use a custom onepager template](https://github.com/themexpert/onepager/wiki/How-to-use-a-custom-onepager-template)
 
