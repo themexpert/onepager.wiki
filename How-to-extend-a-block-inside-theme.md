@@ -2,7 +2,7 @@ You can extend the `view.php`, `style.php` and `block.css` file of any block ins
 To do this you need to create a folder named after the blocks slug that you want to edit, inside a theme.
 
 ###Example:
-Lets extend the Blog 1 block. Find the Onepager default blocks folder. Open the `tx-onepager/blocks/Blogs/blog-1/config.php` file and find the slug.
+
 	
 	.
 	├── wp-content/plugins/tx-onepagger
@@ -14,20 +14,33 @@ Lets extend the Blog 1 block. Find the Onepager default blocks folder. Open the 
 	|   |   |   |   ├── style.php
 	|   |   |   |   ├── block.css
 	|   |   |   |   ├── block.jpg
+    
+Lets extend the Blog 1 block. Find the Onepager default blocks folder. Open the `config.php` file and find the slug.
 
 
 ```php
-<?php return array(
+return array(
   'slug' => 'blog-1',
 
-  .......
+  ...
 ```
 
 Create `blog-1` folder inside themes blocks folder `your-theme/onepager/blocks/blog-1`
 
-Copy the `view.php` and `style.php` file inside `blog-1` folder. Now you can edit them up to your needs. `view.php` and `style.php`  files have access to these variables.
+	
+	.
+	├── wp-content/themes/themename
+	|   ├── onepager
+	|   |   ├── overrides
+	|   |   |   ├── blog-1
+	|   |   |   |   ├── view.php
+	|   |   |   |   ├── style.php
+	|   |   |   |   ├── block.css
+
+Copy the `view.php` ,`style.php` and `block.css` file inside `blog-1` folder. Now you can edit them up to your needs. `view.php` and `style.php`  files have access to these variables.
 
 ###$id
+
 different for every section that implements a block
 
 **example:**
@@ -36,7 +49,9 @@ different for every section that implements a block
   ....
 </section>
 ```
+
 ###$url
+
 url of the block folder
 
 **example:**
@@ -47,6 +62,7 @@ url of the block folder
 ```
 
 ###$content, $settings, $styles
+
 **example:**
 ```php
 <section id="<?php echo $id?>">
