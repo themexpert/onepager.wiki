@@ -9,5 +9,7 @@ Lets override style of `blog-1` block
 
 
 Step 1: create blog-1 folder inside `themename/onepagger/overrides` and put `block.css` file
+
 Step 2: you can copy the contents of `tx-onepager/blocks/blog-1/block.css` and paste in your `block.css` file
+
 Step 3: keep whatever you want
