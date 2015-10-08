@@ -1,3 +1,6 @@
+Onepager uses a custom page template for rendering Onepager pages. You can override this template to open new possibilities by adding a default sidebar, header, footer.
+
+
 ###Default onepager template
 ```php
 <?php /* Template Name: OnePager */ ?>
@@ -25,8 +28,6 @@
 
 ```
 ###Override
-Onepager uses a custom page template for rendering Onepager pages. You can override this template to open new possibilities by adding a default sidebar, header, footer.
-
 Onepager template file location
 
 	.
