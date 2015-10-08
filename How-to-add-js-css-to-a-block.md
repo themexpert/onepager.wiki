@@ -50,7 +50,8 @@ return array(
 	...
 	'assets' => function( $blockRootUrl ){
 		Onepager::addStyle(
-			'my-custom-block-style', $blockRootUrl.'/assets/style.css', 
+			'my-custom-block-style', 
+			$blockRootUrl.'/assets/style.css', 
 			array('tx-bootstrap')
 		);
 	}
