@@ -6,7 +6,6 @@ Onepager template file location
 	|   |   |   ├── onepage.php
 	
 Copy this file inside your theme
-
 	.
 	├── wp-content/themes/themename
 	|   ├── onepager
@@ -14,8 +13,8 @@ Copy this file inside your theme
 	
 
 The most important parts of this file are these function calls 
--the_content()
--wp_head()
--wp_footer()
+- the_content()
+- wp_head()
+- wp_footer()
 
 As long as you do not remove them you are free to do whatever you wish.
