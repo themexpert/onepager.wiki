@@ -152,4 +152,12 @@ You can use any field type in styles but keep it under color, image, margin, pad
 </section>
 ```
 
-view.php file has access to `$id`, `$contents` (array), `$settings` (array), `$styles` (array) 
+view.php file has access to `$id`, `$contents` (array), `$settings` (array), `$styles` (array). View.php is the visual representation of your block.
+
+#Style File
+```php
+#<?php echo $id?> {
+	background: <?php echo $styles['bg_color']?>;
+}
+```
+view.php file has access to `$id`, `$styles` (array). Put your dynamic styles here. `$id` is the id of the block html container that we defined earlier in view.php 
