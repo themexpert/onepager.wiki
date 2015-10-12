@@ -164,3 +164,6 @@ view.php file has access to `$id`, `$styles` (array). Put your dynamic styles he
 
 ##Block style
 `block.css` file on block root is autoloaded if preset. Try to add your block styles in block.css and not in theme `style.css`. It will make your block more decoupled and block like.
+
+##Block screenshot
+`block.jpg` file is the screenshot of how the blocks looks like. Can be of any size. Standard is 300*200px
