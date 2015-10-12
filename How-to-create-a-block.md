@@ -53,4 +53,4 @@ Name of your slug appears on the block image. The name should represt its behavi
 or you are free to write your own catgories.
 
 ###assets (anonymous function)
-You can add assets to your blocks. Follow this article for indepth (click here)[https://github.com/themexpert/onepager/wiki/How-to-add-js-css-to-a-block]
+You can add assets to your blocks. Follow this article for indepth [click here](https://github.com/themexpert/onepager/wiki/How-to-add-js-css-to-a-block)
