@@ -1,4 +1,4 @@
-Lets create a dummy block for onepager. (writing in progress..)
+Lets create a test block for onepager. (writing in progress..)
 
 
 	.
@@ -17,10 +17,26 @@ Lets create a dummy block for onepager. (writing in progress..)
 ```php
 //config.php
 return array(
-    'slug' => 'dummy' //must be unique, add prefix if necessary
-    'name' => 'Dummy' //Could be anything
+    'slug' => 'nt-test' //must be unique, add prefix if necessary
+    'name' => 'NT Test' //Could be anything,
+    'groups' => array('block-category-1', 'block-category-2')
 );
 ```
+###slug (string)
+No two slug of two blocks can be same. So make sure you prefix your name with your block slug. For example if your name is Robert make your block slug `rt-test`
 
-##Things to remember
-1. Always add unique prefix before your block slug name. If your name is Arifur Rahman your prefix could be arbd or ar7 or even ar. So if you are creating a block named Dummy its prefix should be arbd-dummy.
+###name (string)
+Name of your slug appears on the block image. The name should represt its behaviour. Again prefix your block with your name. For example if its Robert make your block name `RT Test`
+
+###groups (array)
+`Groups` is an array. The block can fall under these categories 
+	navbars
+	headers
+	contents
+	portfolios
+	teams
+	testimonials
+	blogs
+	sliders
+	pricings
+	footers 
