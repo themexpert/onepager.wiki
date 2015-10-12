@@ -23,7 +23,24 @@ return array(
     'groups' => array('block-category-1', 'block-category-2'),
     'assets' => function($blockRootUrl){
     	Onepager::addScript('nt-test', $blockRootUrl."/block.js");
-    }
+    },
+
+    'contents'=>array(
+    	array(
+    		'name'=>'title', 
+    		'label'=> 'Title',
+    		'type'='text', 
+    		'value'=>'Hello world', 
+    		'placeholder'=>'Some title'
+    	),
+    	array(
+    		'name'=>'description', 
+    		'label'=> 'Description',
+    		'type'='editor', 
+    		'value'=>'lorem ipsum dolor emmet', 
+    		'placeholder'=>'Some description'
+    	)
+    )
 );
 ```
 ###slug (string)
@@ -54,3 +71,5 @@ or you are free to write your own catgories.
 
 ###assets (anonymous function)
 You can add assets to your blocks. Follow [this article](https://github.com/themexpert/onepager/wiki/How-to-add-js-css-to-a-block)  for in depth assets loading information.
+
+#contents (array of controls)
