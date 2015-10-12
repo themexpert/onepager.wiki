@@ -145,7 +145,7 @@ You can use any field type in settings but keep it under select, switch or somet
 You can use any field type in styles but keep it under color, image, margin, padding or something meaninful for styles. Styles should not deal with content or settings.
 
 ##View File
-```php
+```html
 <section id="<?php echo $id?>" class="nt-test">
 	<h1><?php echo $contents['title']?></h1>
 	<p><?php echo $contents['description']?></p>
