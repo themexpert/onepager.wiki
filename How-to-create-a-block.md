@@ -29,15 +29,21 @@ No two slug of two blocks can be same. So make sure you prefix your name with yo
 Name of your slug appears on the block image. The name should represt its behaviour. Again prefix your block with your name. For example if its Robert make your block name `RT Test`
 
 ###groups (array)
-`Groups` is an array. The block can fall under these categories 
+`Groups` is an array. The block can fall under these categories
 
-	navbars
-	headers
-	contents
-	portfolios
-	teams
-	testimonials
-	blogs
-	sliders
-	pricings
-	footers 
+```php
+'groups'=> array(
+	"navbars",
+	"headers",
+	"contents",
+	"portfolios",
+	"teams",
+	"testimonials",
+	"blogs",
+	"sliders",
+	"pricings",
+	"footers"
+)
+```
+
+or you are free to write your own catgories.
