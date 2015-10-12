@@ -18,6 +18,6 @@ array(
       'name' => 'title', // Required
       'type' => 'editor',
       'label' => 'Title', // Optional, name will use instead
-      'value' => 'Let's make a better website together' // Default value
+      'value' => 'Let\'s make a better website together' // Default value
 ),
 ```
