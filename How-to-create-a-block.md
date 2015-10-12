@@ -72,30 +72,28 @@ or you are free to write your own catgories.
 ###assets (anonymous function)
 You can add assets to your blocks. Follow [this article](https://github.com/themexpert/onepager/wiki/How-to-add-js-css-to-a-block)  for in depth assets loading information.
 
-#contents (array of fields)
+###contents (array of fields)
 Contents should be only text contents of a block. No settings or style information should be preset on `contents` array. You can add as much fields as you want. Find the list of fields available [in this article](https://github.com/themexpert/onepager/wiki/Field-Types). 
 
-Text
+ext
+- [Text](https://github.com/themexpert/onepager/wiki/Field:-Text)
+- [Textarea](https://github.com/themexpert/onepager/wiki/Field:-Textarea)
+- [Select](https://github.com/themexpert/onepager/wiki/Field:-Select)
+- [Editor](https://github.com/themexpert/onepager/wiki/Field:-Editor)
+- [Switch](https://github.com/themexpert/onepager/wiki/Field:-Switch)
+- [Link](https://github.com/themexpert/onepager/wiki/Field:-Link)
 
-- Text
-- Textarea
-- Select
-- Editor
-- Switch
-- Link
-- Repeatable Fields
+epeatable Fields
 
-Repeater Group
-
-- Repeater Single
+- [Repeater Group](https://github.com/themexpert/onepager/wiki/Field:-Repeater-Group)
+- [Repeater Single](https://github.com/themexpert/onepager/wiki/Field:-Repeater-Single)
 
 Media
 
-- Color Picker
-- Media
-- Image
-- Icon
-- Help
+- [Color Picker](https://github.com/themexpert/onepager/wiki/Field:-Colorpicker)
+- [Media](https://github.com/themexpert/onepager/wiki/Field:-Media)
+- [Image](https://github.com/themexpert/onepager/wiki/Field:-Image)
+- [Icon](https://github.com/themexpert/onepager/wiki/Field:-Icon)
 
 Help
 
@@ -103,11 +101,11 @@ Help
 - Note
 
 WordPress Specific
+OnePager basically makes you one page website in WordPress. When you are dealing with WordPress, you must need to deal with WordPress Pages, Menus and Category. So, In Onepager we've bottled them in fields, have a look on them.
 
-- Category
-- Menu
-- Page
+- [Category](https://github.com/themexpert/onepager/wiki/Field:-Category)
+- [Menu](https://github.com/themexpert/onepager/wiki/Field:-Menu)
+- [Page](https://github.com/themexpert/onepager/wiki/Field:-page)
 
 Conditional Fields
-
-- Switch Conditional
+- [Switch Conditional](https://github.com/themexpert/onepager/wiki/Field:-Switch-Conditional)
