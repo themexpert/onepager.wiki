@@ -30,6 +30,7 @@ Name of your slug appears on the block image. The name should represt its behavi
 
 ###groups (array)
 `Groups` is an array. The block can fall under these categories 
+
 	navbars
 	headers
 	contents
