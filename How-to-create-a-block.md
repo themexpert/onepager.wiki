@@ -72,4 +72,6 @@ or you are free to write your own catgories.
 ###assets (anonymous function)
 You can add assets to your blocks. Follow [this article](https://github.com/themexpert/onepager/wiki/How-to-add-js-css-to-a-block)  for in depth assets loading information.
 
-#contents (array of controls)
+#contents (array of fields)
+Contents should be only text contents of a block. No settings or style information should be preset on `contents` array. You can add as much fields as you want. Find the list of fields available 
+[Field Types Reference](https://github.com/themexpert/onepager/wiki/Field-Types)
