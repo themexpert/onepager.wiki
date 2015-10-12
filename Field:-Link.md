@@ -27,5 +27,7 @@ array(
 ### Usage
 
 ```html
-<a href="$contents['link']['url']" target="<?php $contents['link']['target']? '_blank':''?>"><?php echo $contents['link']['text']?></a>
+<a href="$contents['link']['url']" target="<?php $contents['link']['target']? '_blank':''?>">
+ <?php echo $contents['link']['text']?>
+</a>
 ```
