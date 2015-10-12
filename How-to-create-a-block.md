@@ -75,7 +75,8 @@ You can add assets to your blocks. Follow [this article](https://github.com/them
 ###contents (array of fields)
 Contents should be only text contents of a block. No settings or style information should be preset on `contents` array. You can add as much fields as you want. Find the list of fields available [in this article](https://github.com/themexpert/onepager/wiki/Field-Types). 
 
-ext
+Text
+
 - [Text](https://github.com/themexpert/onepager/wiki/Field:-Text)
 - [Textarea](https://github.com/themexpert/onepager/wiki/Field:-Textarea)
 - [Select](https://github.com/themexpert/onepager/wiki/Field:-Select)
@@ -83,7 +84,7 @@ ext
 - [Switch](https://github.com/themexpert/onepager/wiki/Field:-Switch)
 - [Link](https://github.com/themexpert/onepager/wiki/Field:-Link)
 
-epeatable Fields
+Repeatable Fields
 
 - [Repeater Group](https://github.com/themexpert/onepager/wiki/Field:-Repeater-Group)
 - [Repeater Single](https://github.com/themexpert/onepager/wiki/Field:-Repeater-Single)
@@ -101,6 +102,7 @@ Help
 - Note
 
 WordPress Specific
+
 OnePager basically makes you one page website in WordPress. When you are dealing with WordPress, you must need to deal with WordPress Pages, Menus and Category. So, In Onepager we've bottled them in fields, have a look on them.
 
 - [Category](https://github.com/themexpert/onepager/wiki/Field:-Category)
