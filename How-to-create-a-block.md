@@ -138,8 +138,8 @@ OnePager basically makes you one page website in WordPress. When you are dealing
 Conditional Fields
 - [Switch Conditional](https://github.com/themexpert/onepager/wiki/Field:-Switch-Conditional)
 
-###settings
+###settings (array of fields)
 You can use any field type in settings but keep it under select, switch or something meaninful. Settings should not deal with content or style.
 
-###styles
+###styles (array of fields)
 You can use any field type in styles but keep it under color, image, margin, padding or something meaninful for styles. Styles should not deal with content or settings.
