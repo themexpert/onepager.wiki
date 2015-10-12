@@ -40,6 +40,32 @@ return array(
     		'value'=>'lorem ipsum dolor emmet', 
     		'placeholder'=>'Some description'
     	)
+    ),
+
+    'settings'=>array(
+			array(
+		    'name'     => 'animation',
+		    'label'    => 'Animation',
+		    'type'     => 'select',
+		    'value'    => 'fadeInUp',
+		    'options'  => array(
+	        '0'             => 'None',
+	        'fadeIn'        => 'Fade',
+	        'fadeInLeft'    => 'Slide Left',
+	        'fadeInRight'   => 'Slide Right',
+	        'fadeInUp'      => 'Slide Up',
+	        'fadeInDown'    => 'Slide Down',
+	      ),
+	    ),
+    ),
+
+    'styles'=>array(
+			array(
+	      'name'    => 'bg_color',
+	      'label'   => 'Background Color',
+	      'type'    => 'colorpicker',
+	      'value'   => '#fff'
+	    ),
     )
 );
 ```
