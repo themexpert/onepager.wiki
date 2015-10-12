@@ -18,6 +18,6 @@ array(
       'name' => 'title', // Required
       'type' => 'switch',
       'label' => 'Title', // Optional, name will use instead
-      'value' => 'true or false' // Default value
+      'value' => true // Default value `false`
 ),
 ```
