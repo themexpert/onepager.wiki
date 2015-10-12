@@ -76,6 +76,7 @@ You can add assets to your blocks. Follow [this article](https://github.com/them
 Contents should be only text contents of a block. No settings or style information should be preset on `contents` array. You can add as much fields as you want. Find the list of fields available [in this article](https://github.com/themexpert/onepager/wiki/Field-Types). 
 
 Text
+
 -Text
 -Textarea
 -Select
@@ -85,8 +86,10 @@ Text
 -Repeatable Fields
 
 Repeater Group
+
 -Repeater Single
--Media
+
+Media
 
 -Color Picker
 -Media
@@ -95,13 +98,16 @@ Repeater Group
 -Help
 
 Help
+
 -Divider
 -Note
 
 WordPress Specific
+
 -Category
 -Menu
 -Page
 
 Conditional Fields
+
 -Switch Conditional
