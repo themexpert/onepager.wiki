@@ -77,37 +77,37 @@ Contents should be only text contents of a block. No settings or style informati
 
 Text
 
--Text
--Textarea
--Select
--Editor
--Switch
--Link
--Repeatable Fields
+- Text
+- Textarea
+- Select
+- Editor
+- Switch
+- Link
+- Repeatable Fields
 
 Repeater Group
 
--Repeater Single
+- Repeater Single
 
 Media
 
--Color Picker
--Media
--Image
--Icon
--Help
+- Color Picker
+- Media
+- Image
+- Icon
+- Help
 
 Help
 
--Divider
--Note
+- Divider
+- Note
 
 WordPress Specific
 
--Category
--Menu
--Page
+- Category
+- Menu
+- Page
 
 Conditional Fields
 
--Switch Conditional
+- Switch Conditional
