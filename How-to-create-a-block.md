@@ -10,6 +10,7 @@ Lets create a test block for onepager. (writing in progress..)
 	|   |   |   |   ├── view.php
 	|   |   |   |   ├── style.php
 	|   |   |   |   ├── block.css
+	|   |   |   |   ├── block.js
 	|   |   |   |   ├── block.jpg
 
 
@@ -19,7 +20,10 @@ Lets create a test block for onepager. (writing in progress..)
 return array(
     'slug' => 'nt-test' //must be unique, add prefix if necessary
     'name' => 'NT Test' //Could be anything,
-    'groups' => array('block-category-1', 'block-category-2')
+    'groups' => array('block-category-1', 'block-category-2'),
+    'assets' => function($blockRootUrl){
+    	Onepager::addScript('nt-test', $blockRootUrl."/block.js");
+    }
 );
 ```
 ###slug (string)
@@ -47,3 +51,6 @@ Name of your slug appears on the block image. The name should represt its behavi
 ```
 
 or you are free to write your own catgories.
+
+###assets (anonymous function)
+You can add assets to your blocks. Follow this article for indepth (click here)[https://github.com/themexpert/onepager/wiki/How-to-add-js-css-to-a-block]
