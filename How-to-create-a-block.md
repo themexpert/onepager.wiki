@@ -14,7 +14,7 @@ Lets create a test block for onepager. (writing in progress..)
 	|   |   |   |   ├── block.jpg
 
 
-##Configuration file
+## Configuration file
 ```php
 //config.php
 return array(
@@ -69,13 +69,13 @@ return array(
     )
 );
 ```
-###slug (string)
+### slug (string)
 No two slug of two blocks can be same. So make sure you prefix your name with your block slug. For example if your name is Robert make your block slug `rt-test`
 
-###name (string)
+### name (string)
 Name of your slug appears on the block image. The name should represt its behaviour. Again prefix your block with your name. For example if its Robert make your block name `RT Test`
 
-###groups (array)
+### groups (array)
 `Groups` is an array. The block can fall under these categories
 
 ```php
@@ -95,10 +95,10 @@ Name of your slug appears on the block image. The name should represt its behavi
 
 or you are free to write your own catgories.
 
-###assets (anonymous function)
+### assets (anonymous function)
 You can add assets to your blocks. Follow [this article](https://github.com/themexpert/onepager/wiki/How-to-add-js-css-to-a-block)  for in depth assets loading information.
 
-###contents (array of fields)
+### contents (array of fields)
 Contents should be only text contents of a block. No settings or style information should be preset on `contents` array. You can add as much fields as you want. Find the list of fields available [in this article](https://github.com/themexpert/onepager/wiki/Field-Types). 
 
 Text
@@ -138,13 +138,13 @@ OnePager basically makes you one page website in WordPress. When you are dealing
 Conditional Fields
 - [Switch Conditional](https://github.com/themexpert/onepager/wiki/Field:-Switch-Conditional)
 
-###settings (array of fields)
+### settings (array of fields)
 You can use any field type in settings but keep it under select, switch or something meaninful. Settings should not deal with content or style.
 
-###styles (array of fields)
+### styles (array of fields)
 You can use any field type in styles but keep it under color, image, margin, padding or something meaninful for styles. Styles should not deal with content or settings.
 
-##View File
+## View File
 ```html
 <section id="<?php echo $id?>" class="nt-test">
 	<h1><?php echo $contents['title']?></h1>
@@ -154,7 +154,7 @@ You can use any field type in styles but keep it under color, image, margin, pad
 
 view.php file has access to `$id`, `$contents` (array), `$settings` (array), `$styles` (array). View.php is the visual representation of your block.
 
-##Style File
+## Style File
 ```php
 #<?php echo $id?> {
 	background: <?php echo $styles['bg_color']?>;
@@ -162,8 +162,8 @@ view.php file has access to `$id`, `$contents` (array), `$settings` (array), `$s
 ```
 view.php file has access to `$id`, `$styles` (array). Put your dynamic styles here. `$id` is the id of the block html container that we defined earlier in view.php 
 
-##Block style
+## Block style
 `block.css` file on block root is autoloaded if preset. Try to add your block styles in block.css and not in theme `style.css`. It will make your block more decoupled and block like.
 
-##Block screenshot
+## Block screenshot
 `block.jpg` file is the screenshot of how the blocks looks like. Can be of any size. Standard is 300*200px
